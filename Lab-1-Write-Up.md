@@ -1,3 +1,6 @@
+***
+| **Due** Jan 25 by 1pm | **Points** 100 | **Submitting** a file upload | **File Types** rs | **Available** Jan 9 at 1:35pm - Jan 28 at 1pm |
+***
 ## Overview
 You will be testing your virtual machine, and you will be upgrading the tools on them.
 
