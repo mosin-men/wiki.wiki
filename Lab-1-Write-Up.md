@@ -160,6 +160,6 @@ and
 ```
 cargo run
 ```
-This command will bring up your command interface and start accepting userinputs as shown in the Example Interaction section.
+This command will bring up your command interface and start accepting user inputs as shown in the Example Interaction section.
 ## Submission
 As a group, submit your Rust file (main.rs).
