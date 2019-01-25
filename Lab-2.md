@@ -36,7 +36,7 @@ crate-type = ["staticlib"]
 ## Assignment
 Lab 2 requires you to write the bootloader and UART driver to be able to boot and communicate with your OS. Do not write your UART driver outside of lib.rs. We will move this later into a file, such as uart.rs.
 
-See Booting for BOOTING information.
+See [Booting](./Booting) for BOOTING information.
 
 See Sifive UART for UART information.
 
