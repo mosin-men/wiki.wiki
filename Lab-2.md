@@ -18,7 +18,7 @@ xargo new --lib name_of_your_os
 ```
 2. Go into the created folder.
 
-3. Download Xargo.toml
+3. Download [Xargo.toml](https://github.com/mosin-men/wiki/blob/master/Xargo.toml)
 
 4. Add the following lines to your Cargo.toml:
 ```
