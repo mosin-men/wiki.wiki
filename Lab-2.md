@@ -38,7 +38,7 @@ Lab 2 requires you to write the bootloader and UART driver to be able to boot an
 
 See [Booting](./Booting) for BOOTING information.
 
-See Sifive UART for UART information.
+See [Sifive UART](./Sifive-UART) for UART information.
 
 ## Compiling
 You will need to create a Makefile to compile your OS. The xargo command will only compile your static library. The Makefile needs to assemble all of your .S files, and then link all of the assembly objects with your static library to create a kernel.elf file. Qemu allows you to run a .elf file, however, when we upload to the actual boards, this elf file needs to be converted into a flat binary using riscv64-unknown-linux-gnu-objcopy -O binary kernel.elf kernel.bin.
