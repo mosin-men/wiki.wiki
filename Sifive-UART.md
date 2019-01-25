@@ -23,4 +23,4 @@ F_in     -> master clock frequency     (Hz)
 divisor  -> clock divisor which is entered into the divisor register.
 ```
 
-Please see UART.pdf for information on the UART system in the RISC-V HiFive and E31 systems.
+Please see [UART.pdf](https://github.com/mosin-men/wiki/blob/master/UART.pdf) for information on the UART system in the RISC-V HiFive and E31 systems.
